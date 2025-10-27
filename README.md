@@ -53,3 +53,6 @@ Notes & next steps
 - For production, consider adding a Dockerfile, a proper WSGI server (gunicorn) configuration and building the frontend into static files to be served by Flask or a dedicated static host.
 - Add input validation and sanitize model inputs.
 
+```
+- Even Linear Regression won’t predict your success — you have to train yourself first.
+```
