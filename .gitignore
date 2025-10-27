@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Ignore these specific files and folders
+Cleaned_Car.csv
+11Cleaned_Car_data.csv
+quikr_car.csv
+Quikr Analysis.ipynb
+anaconda_projects/
+
+# Optional (if you want to keep all other CSVs)
+# *.csv  <-- don't include this line
